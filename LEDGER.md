@@ -312,6 +312,8 @@ Units: 1 Neki = 1 rupee of work at today's market price (what it costs to get th
 | 304 | 2026-11-28 | Kamal Khatwani | Work (99%) on #244: Projects started from Claude get a working ledger and fair prices | 2,376 | provisional | https://github.com/kamal0808/ideato/pull/206 |
 | 305 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #247: Link Ideato's Glama listing from the connect page | 4 | provisional | https://github.com/kamal0808/ideato/pull/207 |
 | 306 | 2026-12-02 | Kamal Khatwani | Work (99%) on #247: Link Ideato's Glama listing from the connect page | 346 | provisional | https://github.com/kamal0808/ideato/pull/207 |
+| 307 | 2026-12-05 | Kamal Khatwani | Idea (1%) for #248: Let ideas inside open projects be public | 18 | provisional | https://github.com/kamal0808/ideato/pull/208 |
+| 308 | 2026-12-05 | Kamal Khatwani | Work (99%) on #248: Let ideas inside open projects be public | 1,782 | provisional | https://github.com/kamal0808/ideato/pull/208 |
 
 ## Row 1 breakdown (rebuild cost on rate card v2, 2026-10-08)
 
