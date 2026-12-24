@@ -316,6 +316,8 @@ Units: 1 Neki = 1 rupee of work at today's market price (what it costs to get th
 | 308 | 2026-12-05 | Kamal Khatwani | Work (99%) on #248: Let ideas inside open projects be public | 1,782 | provisional | https://github.com/kamal0808/ideato/pull/208 |
 | 309 | 2026-12-16 | Kamal Khatwani | Idea (1%) for #227: Get the Monday newsletter draft arriving again | 8 | provisional | https://github.com/kamal0808/ideato/pull/209 |
 | 310 | 2026-12-16 | Kamal Khatwani | Work (99%) on #227: Get the Monday newsletter draft arriving again | 792 | provisional | https://github.com/kamal0808/ideato/pull/209 |
+| 311 | 2026-12-24 | Kamal Khatwani | Idea (1%) for #249: Keep every idea with the project it belongs to | 12 | provisional | https://github.com/kamal0808/ideato/pull/211 |
+| 312 | 2026-12-24 | Kamal Khatwani | Work (99%) on #249: Keep every idea with the project it belongs to | 1,188 | provisional | https://github.com/kamal0808/ideato/pull/211 |
 
 ## Row 1 breakdown (rebuild cost on rate card v2, 2026-10-08)
 
